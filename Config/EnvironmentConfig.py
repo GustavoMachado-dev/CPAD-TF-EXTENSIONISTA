@@ -1,0 +1,6 @@
+API_DEFAULT_ENDPOINT = "https://dadosabertos.camara.leg.br/api/v2/"
+MONGODB_URI = "mongodb://localhost:27017"
+MONGO_DB_NAME = "your_database_name"
+MONGO_COLLECTION_NAME = "your_collection_name"
+MONGO_USER = "your_mongo_user"
+MONGO_PASSWORD = "your_mongo_password"

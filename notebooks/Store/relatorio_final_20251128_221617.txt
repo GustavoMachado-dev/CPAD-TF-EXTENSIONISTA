@@ -1,0 +1,53 @@
+================================================================================
+RELATÓRIO FINAL - ENGAJAMENTO PARLAMENTAR EM SAÚDE (2020-2022)
+================================================================================
+
+Data: 28/11/2025 22:16
+Período analisado: 2020-2022 (Pandemia COVID-19)
+
+1. PROPOSIÇÕES DE SAÚDE
+--------------------------------------------------------------------------------
+   Total: 600
+   Aprovadas: 598 (99.7%)
+   Por ano:
+      2020: 200 proposições, 200 aprovadas
+      2021: 200 proposições, 199 aprovadas
+      2022: 200 proposições, 199 aprovadas
+
+2. DEPUTADOS
+--------------------------------------------------------------------------------
+   Total analisados: 613
+   IES médio: 0.000
+   IES máximo: 0.000
+
+3. GASTOS CEAP
+--------------------------------------------------------------------------------
+   Deputados com dados: 0
+   Total gasto: R$ 0.00
+   Média: R$ nan
+
+4. TOP 10 DEPUTADOS POR IES
+--------------------------------------------------------------------------------
+   Abílio Santana (PSC-BA) - IES: 0.000
+   Abou Anni (UNIÃO-SP) - IES: 0.000
+   Acácio Favacho (MDB-AP) - IES: 0.000
+   Adolfo Viana (PSDB-BA) - IES: 0.000
+   Adriana Ventura (NOVO-SP) - IES: 0.000
+   ADRIANO DO BALDY (PP-GO) - IES: 0.000
+   Aécio Neves (PSDB-MG) - IES: 0.000
+   Aelton Freitas (PP-MG) - IES: 0.000
+   Afonso Florence (PT-BA) - IES: 0.000
+   Afonso Hamm (PP-RS) - IES: 0.000
+
+5. TOP 10 PARTIDOS POR IES MÉDIO
+--------------------------------------------------------------------------------
+   AVANTE: 0.000 (n=7)
+   CIDADANIA: 0.000 (n=8)
+   SOLIDARIEDADE: 0.000 (n=9)
+   REPUBLICANOS: 0.000 (n=54)
+   PV: 0.000 (n=5)
+   PTB: 0.000 (n=5)
+   PT: 0.000 (n=63)
+   PSOL: 0.000 (n=9)
+   PSDB: 0.000 (n=31)
+   PSD: 0.000 (n=58)
